@@ -1,0 +1,396 @@
+@media(min-width:1650px){
+ .pantry-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .dict-grid{grid-template-columns:repeat(9,minmax(0,1fr))}
+}
+@media(max-width:1250px){
+ :root{--space:3.8vw}
+ .site-top{gap:20px}
+ .top-tools{gap:18px}
+ .top-tools .tool span{display:none}
+ .primary-nav{gap:27px}
+ .top-tools .tool{min-width:28px;justify-content:center}
+ .top-tools .count.tiny{top:0;left:16px}
+ .hero-text .btn.big{min-height:51px;padding:0 21px;font-size:15px}
+ .cover{padding-inline:5%}
+ .cover h1{font-size:clamp(66px,6.9vw,95px)}
+ .hot3{left:43%;top:68%}
+ .food-grid{gap:12px}
+ .dict-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .pantry-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .pantry-grid .food-tile{padding-inline:6px}
+ .food-toolbar .btn{padding:0 16px}
+ .fridge-layout{gap:26px}
+ .duo{gap:14px;padding-inline:16px}
+ .duo-art{height:85px}
+ .week{gap:9px}
+ .plan-day{padding-inline:9px}
+ .plan-date b{font-size:19px}
+ .plan-entry b{font-size:14px;padding:10px}
+ .recipe-hero,.recipe-body{gap:4%}
+ .recipe-name{padding-right:0}
+ .recipe-name .btn{padding:0 14px;gap:7px;font-size:14px}
+ .recipe-name .actions{gap:8px}
+ .big-plate{aspect-ratio:1.35}
+}
+@media(max-width:1030px){
+ :root{--space:3.4vw;--gutter:20px}
+ .site-top{min-height:79px;gap:15px}
+ .primary-nav{gap:21px}
+ .primary-nav a{font-size:14px}
+ .primary-nav .pizza-nav{font-size:15px}
+ .top-tools{gap:11px}
+ .top-tools .tool{min-width:28px}
+ .brand{gap:6px}
+ .brand img{width:36px}
+ .brand span{font-size:28px}
+ .cover{min-height:411px;padding:35px 4.6%}
+ .hero-art{object-position:53% center}
+ .cover:before{background:linear-gradient(90deg,#071e0e74 0%,#071b1145 44%,transparent 67%)}
+ .cover h1{font-size:clamp(64px,7.9vw,84px)}
+ .hero-text .actions{gap:10px}
+ .hero-text .btn.big{font-size:15px;min-height:48px;padding-inline:17px}
+ .hot3{display:none}
+ .pizza-hero{min-height:320px}
+ .pizza-hero:before{background:linear-gradient(90deg,#470d07b3 0%,#4a100b4d 43%,transparent 72%)}
+ .food-grid{gap:12px 8px}
+ .food-tile{padding-inline:5px}
+ .food-tile small{font-size:13px}
+ .picks .food-tile strong{font-size:16px}
+ .tick,.picks .tick{width:26px;height:26px;min-width:26px;min-height:26px}
+ .picks .tick{right:-3px;bottom:-3px}
+ .recipe-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px var(--gutter)}
+ .home-menu .recipe-grid,.detail .shelf .recipe-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .recipe-card .icon-btn.save{min-width:33px;min-height:33px;top:10px;right:10px}
+ .duos{gap:14px}
+ .duo{gap:12px;padding-inline:13px}
+ .duo-art{height:70px}
+ .duo b{font-size:18px}
+ .ribbon{gap:14px}
+ .heading-side{gap:17px}
+ .dict-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .pantry-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .fridge-layout{grid-template-columns:minmax(0,1fr) 285px;gap:20px}
+ .shelf-panel{padding:19px}
+ .food-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .food-toolbar .search{grid-column:1/-1}
+ .food-toolbar .btn{min-height:46px}
+ .pill{font-size:14px;padding:7px 14px}
+ .pills{gap:8px}
+ .filter-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .avoid{grid-column:span 2}
+ .friends{grid-column:1/-1}
+ .ingredient-hero{grid-template-columns:minmax(150px,1fr) minmax(260px,2fr);gap:26px}
+ .food-portrait img{max-height:170px}
+ .week{display:flex;flex-direction:column}
+ .plan-day{display:grid;grid-template-columns:90px minmax(0,1fr);min-height:0;align-items:start;padding:15px;gap:15px}
+ .plan-date{padding:15px 0;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+ .plan-food{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+ .plan-entry a{width:100%}
+ .plan-entry .thumb{aspect-ratio:1.9}
+ .material{grid-template-columns:minmax(0,1fr) minmax(45px,auto) 93px;gap:9px}
+ .quantity{max-width:119px}
+ .mat-name{gap:7px}
+ .mat-name img{width:29px;height:29px}
+ .cook-layout{gap:25px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+ .cook-card{padding:23px}
+ .footlinks{gap:16px}
+}
+@media(max-width:860px){
+ .site-top{display:flex;justify-content:space-between;gap:10px}
+ .top-tools{gap:13px}
+ .primary-nav{display:none}
+ .icon-btn.hamburger{display:flex}
+ .top-tools .tool{width:32px;min-height:42px}
+ .top-tools .plan-tool{display:none}
+ .top-tools .tool span{display:none}
+ .cover{min-height:385px}
+ .hero-text h1{font-size:clamp(55px,8.8vw,74px)}
+ .hero-text .actions{margin-top:23px}
+ .hero-text .btn.big{font-size:14px;padding-inline:16px;gap:8px}
+ .hero-text .i-fridge{display:none}
+ .hero-text>p{font-size:15px}
+ .kicker{font-size:12px}
+ .hot{width:28px;height:28px;box-shadow:0 0 0 5px #fffceb4d}
+ .hot1{left:75%}
+ .hot2{left:89%}
+ .pick-section .section-heading{margin-bottom:13px}
+ .picks{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 16px}
+ .picks .food-pic{max-width:124px}
+ .picks .tick{width:30px;height:30px}
+ .ribbon h2{font-size:35px}
+ .ribbon>span{font-size:14px}
+ .heading-side .text-btn,.text-btn{font-size:14px;gap:6px}
+ .home-menu .recipe-grid,.detail .shelf .recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:29px var(--gutter)}
+ .pizza-hero{min-height:283px}
+ .pizza-banner{padding:36px;min-height:280px}
+ .pizza-banner h2{font-size:58px}
+ .duos{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .duo{display:grid;grid-template-columns:1fr auto;gap:8px 5px;padding:17px}
+ .duo-art{grid-column:1/-1;width:125px;max-width:100%;height:88px;margin:auto}
+ .fridge-layout{display:flex;flex-direction:column;gap:22px}
+ .pantry-catalog,.shelf-panel{width:100%}
+ .shelf-panel{order:-1;position:static;max-height:none;padding:19px 21px}
+ .fridge-blank{display:flex;align-items:center;gap:16px;padding:12px 0 5px}
+ .fridge-blank img{display:none}
+ .fridge-blank p{margin:0}
+ .shelf-panel .basics{margin:12px 0 0}
+ .shelf-panel .basics summary{padding-block:12px}
+ .shelf-panel>.btn{display:none}
+ .shelf-panel .safety{margin:5px auto 0}
+ .shelf-panel .safety summary{padding-bottom:0}
+ .shelf-panel .safety[open] summary{padding-bottom:12px}
+ .shelf-list{display:flex;gap:7px;flex-wrap:wrap;max-height:205px}
+ .shelf-item{gap:3px;padding:3px;border-radius:40px}
+ .shelf-item a{font-size:14px;gap:4px}
+ .shelf-item img{width:27px;height:27px}
+ .shelf-item .star-btn,.shelf-item .remove{min-width:32px;min-height:32px}
+ .food-toolbar{display:flex}
+ .food-toolbar .btn{min-height:50px}
+ .pantry-grid,.dict-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .recipe-hero,.recipe-body{gap:28px}
+ .recipe-hero{align-items:start}
+ .recipe-name h1{font-size:31px}
+ .recipe-name>.intro,.recipe-name .specs{font-size:15px;margin-top:12px}
+ .recipe-name .actions,.recipe-name .small-actions{margin-top:17px}
+ .recipe-name .btn{min-height:42px;padding:0 13px;font-size:14px}
+ .big-plate{aspect-ratio:1.06}
+ .recipe-body{grid-template-columns:1fr;gap:46px}
+ .quantity{max-width:200px}
+ .mat-name img{width:35px;height:35px}
+ .cook-layout{grid-template-columns:1fr}
+ .cook-card{position:static;padding:28px}
+ .cook-instruction{min-height:260px}
+ .source-split{gap:5%}
+ .footer-row{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:680px){
+ :root{--space:18px;--gutter:15px}
+ html{scrollbar-gutter:auto}
+ .site-top{min-height:72px}
+ .brand img{width:33px}
+ .brand span{font-size:25px}
+ .top-tools{gap:6px;margin-right:-4px}
+ .top-tools .tool,.top-tools .icon-btn{width:33px;min-width:33px}
+ .top-tools .tool .i,.top-search .i{width:20px;height:20px}
+ .cover{align-items:flex-end;padding:31px 27px;min-height:clamp(408px,94vw,506px);border-radius:22px}
+ .hero-art{object-position:60% 50%}
+ .cover:before{background:linear-gradient(9deg,#082411fa 0%,#0a2b1490 46%,#0b2b1435 73%,transparent 90%),linear-gradient(90deg,#05260b9e 0%,transparent 76%)}
+ .hero-text h1{font-size:clamp(50px,11.8vw,77px);letter-spacing:-.041em;line-height:.99;margin:15px 0 0 -2px}
+ .hero-text .kicker{font-size:11px;gap:9px}
+ .hero-text .kicker .sun{font-size:21px}
+ .hero-text>p{font-size:15px;letter-spacing:.02em;margin-top:16px}
+ .hero-text .actions{flex-wrap:nowrap;gap:9px}
+ .hero-text .btn.big{font-size:14px;padding:0 16px;min-height:46px;gap:8px}
+ .hero-text .btn.big svg{width:18px}
+ .hot1{top:24%;left:78%}
+ .hot2{display:none}
+ .hot span{display:none}
+ .ribbon,.heading-side{gap:9px}
+ .ribbon h1,.inner .ribbon h1{font-size:clamp(41px,9vw,56px)}
+ .ribbon h2{font-size:clamp(30px,7vw,42px)}
+ .ribbon>span{font-size:13px;letter-spacing:.015em}
+ .section-heading,.inner>.section-heading{margin-bottom:22px;gap:10px}
+ .heading-side .text-btn{font-size:14px;gap:5px}
+ .heading-side .text-btn .i{width:17px}
+ .pick-section{margin-top:32px}
+ .pick-section .section-heading{margin-bottom:11px}
+ .picks{gap:8px}
+ .picks .food-tile{padding:6px 3px 10px;border-radius:14px}
+ .picks .food-pic{width:100%;aspect-ratio:1.05}
+ .picks .food-tile strong{font-size:15px;margin-top:9px;letter-spacing:0}
+ .food-tile small,.picks .food-tile small{font-size:12px;margin-top:2px}
+ .picks .tick,.tick,.icon-btn.tick{width:25px;height:25px;min-width:25px;min-height:25px;right:0}
+ .picks .tick{bottom:-3px;right:-2px}
+ .tick .i{width:15px;height:15px}
+ .shelf{margin-top:42px}
+ .home-menu .section-heading{flex-wrap:wrap}
+ .home-menu .heading-side .text-btn+.text-btn{display:none}
+ .recipe-grid,.home-menu .recipe-grid,.detail .shelf .recipe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px var(--gutter)}
+ .card-pic{border-radius:15px;aspect-ratio:1.23}
+ .recipe-card .icon-btn.save{top:8px;right:8px;min-width:32px;min-height:32px}
+ .recipe-card .save .i{width:17px;height:17px}
+ .card-data{padding:11px 1px 0}
+ .card-flags,.byline{font-size:12px}
+ .card-data h3{font-size:18px;margin-top:4px}
+ .byline{margin-top:6px}
+ .match-text{font-size:14px}
+ .stamp{min-height:25px;font-size:12px;left:8px;bottom:8px;padding:3px 9px}
+ .pizza-banner{margin-top:44px;padding:30px 23px;min-height:246px}
+ .pizza-banner:before{background:linear-gradient(90deg,#4c0d09bd 0%,#500d088f 35%,transparent 88%),url("art/slice.webp") 54% center/cover}
+ .pizza-banner .kicker{font-size:11px}
+ .pizza-banner h2{font-size:49px;margin-top:12px}
+ .pizza-banner p{font-size:14px;margin:12px 0 20px;letter-spacing:.03em}
+ .pizza-banner .btn{min-height:42px;font-size:14px}
+ .duos{grid-template-columns:1fr;gap:11px}
+ .duo{display:flex;padding:12px 22px 12px 16px;gap:17px}
+ .duo-art{height:72px;width:110px;margin:0}
+ .duo b{font-size:19px}
+ .inner{padding-top:20px}
+ .inner>.section-heading .ribbon{flex-direction:column;gap:7px}
+ .inner>.section-heading .ribbon>span{font-size:15px}
+ .inner>.section-heading{align-items:flex-end;flex-wrap:wrap}
+ .inner .heading-side .btn{min-height:40px;font-size:14px;padding:0 15px}
+ .lede{margin:-6px 0 18px;font-size:15px}
+ .food-toolbar,.search-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .food-toolbar .search,.search-row .search{grid-column:1/-1}
+ .food-toolbar .btn,.search-row .btn{min-height:45px;padding-inline:15px;font-size:14px}
+ .search{min-height:48px;padding-left:17px}
+ .search>input{height:46px}
+ .pill{font-size:14px;padding:7px 13px;min-height:37px}
+ #foodTabs,.catalogue-controls>.pills{margin-top:17px}
+ .catalogue-controls>.pills,#foodTabs>.pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:4px var(--space);margin-inline:calc(-1 * var(--space))}
+ #foodTabs>.pills{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:max-content;gap:7px}
+ .filter-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;padding:16px}
+ .filter-options .avoid{grid-column:1/-1}
+ .filter-options input,.filter-options select{font-size:16px}
+ .match-controls{margin-top:12px;gap:9px;padding-bottom:16px}
+ .chip{font-size:14px;min-height:37px;padding-inline:12px}
+ .shortfall{order:3;width:100%;overflow-x:auto;scrollbar-width:none}
+ .shortfall .pills{width:max-content}
+ .shortfall .pill{padding:7px 11px;font-size:13px}
+ .number-row,.catalogue .number-row{margin:20px 0 14px;gap:10px}
+ .number-row>span{font-size:15px;white-space:nowrap}
+ .number-row small{font-size:12px;text-align:right}
+ .inventory-line{font-size:13px;gap:10px}
+ .pantry-grid,.dict-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+ .pantry-grid .food-tile,.dictionary .food-tile{border-radius:15px;padding:12px 5px}
+ .food-pic{width:90%;max-width:118px}
+ .food-tile strong{font-size:15px;letter-spacing:0;margin-top:9px}
+ .dictionary .tick{right:7px;top:7px}
+ .shelf-panel{padding:15px 17px;border-radius:18px}
+ .fridge-label h2,.friends h2{font-size:20px}
+ .fridge-label h2 span{font-size:18px}
+ .fridge-blank{gap:9px;flex-wrap:wrap;justify-content:space-between}
+ .fridge-blank p,.fridge-blank .link{font-size:14px}
+ .basics summary{gap:7px}
+ .shelf-item img{display:none}
+ .shelf-panel .mini-hint{font-size:13px;margin:5px 0 10px}
+ .shelf-panel .safety{margin-top:0}
+ .ingredient-hero{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:21px 16px;padding:24px 19px;margin:14px 0 25px;border-radius:21px}
+ .ingredient-hero h1{font-size:27px}
+ .ingredient-hero i{font-size:22px}
+ .ingredient-hero .btn{font-size:14px;min-height:40px;padding:0 15px}
+ .friends p{margin-bottom:12px}
+ .pizza-hero{min-height:320px;margin-bottom:22px}
+ .pizza-hero:before{background:linear-gradient(7deg,#4c0c09f0,#4c0c097e 56%,transparent 95%),linear-gradient(90deg,#4b100588 0%,transparent 72%)}
+ .pizza-hero .hero-art{object-position:62% 50%}
+ .pizza-hero .hero-text h1{font-size:clamp(49px,11.5vw,76px)}
+ .subpage{padding-top:2px}
+ .crumbs{margin-bottom:13px}
+ .back,.crumbs .text-btn{font-size:14px}
+ .recipe-hero{grid-template-columns:1fr;gap:21px}
+ .big-plate{aspect-ratio:1.6;border-radius:20px}
+ .recipe-name h1{margin-top:7px}
+ .recipe-name .btn{min-height:44px}
+ .recipe-name .specs{gap:10px 16px}
+ .recipe-body{margin-top:32px}
+ .mat-name{font-size:15px;gap:6px}
+ .quantity{max-width:105px;font-size:14px}
+ .mat-name img{width:29px;height:29px}
+ .material{gap:8px}
+ .part-header h2{font-size:23px}
+ .method-list li{gap:15px;font-size:16px}
+ .method-list li b{font-size:22px}
+ .shopbar .btn{width:100%}
+ .credit,.source-note{padding:22px}
+ .cook-card{padding:21px 19px}
+ .cook-instruction{min-height:242px;padding-block:22px}
+ .cook-status h1{font-size:20px}
+ .cook-instruction>b{font-size:24px}
+ .cook-instruction>p{font-size:22px}
+ .cook-actions{padding-top:20px}
+ .cook-actions .btn{font-size:14px;min-height:45px;padding-inline:17px}
+ #addItem{grid-template-columns:minmax(0,1fr) auto;padding:14px;gap:10px}
+ #addItem #buy{grid-column:1/-1}
+ #addItem .btn{padding-inline:18px}
+ .summary{gap:11px;font-size:14px;flex-wrap:wrap}
+ .summary .btn{font-size:14px;min-height:42px;padding-inline:14px}
+ .grocery label{gap:11px}
+ .grocery img{width:36px;height:36px}
+ .grocery b{font-size:16px}
+ .grocery small{font-size:13px}
+ .grocery{gap:0}
+ .planner-toolbar{flex-direction:column;align-items:flex-start;gap:13px}
+ .planner-toolbar .actions{gap:9px}
+ .planner-toolbar .btn{font-size:14px;padding:0 15px;min-height:42px}
+ .week{margin-top:18px}
+ .plan-day{grid-template-columns:58px minmax(0,1fr);padding:12px;gap:9px}
+ .plan-date{padding-top:5px}
+ .plan-food{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .source-split{display:block}
+ .source-split .editorial-notes{margin-top:35px}
+ .source-split p{font-size:15px}
+ .modal-heading{padding:20px 20px 12px}
+ .modal-heading h2{font-size:21px}
+ .modal-body{padding:4px 20px 21px}
+ .math-args{gap:9px;grid-template-columns:.85fr 1.1fr 1.45fr}
+ .math-args input,.math-args select{width:100%;padding-inline:8px}
+ .math-totals b{font-size:27px}
+ .camera-opts .btn{padding:0 12px}
+ #quickBar{width:max-content}
+ .tray{gap:13px;padding:7px}
+ .tray-food{font-size:14px;margin-left:7px}
+ .tray-food img{width:34px;height:34px}
+ .tray .btn{font-size:14px;padding:0 17px;min-height:43px}
+ .tray-food span{margin-inline:10px 4px}
+ .flash{font-size:14px}
+ #quickBar,.flash,#clockFace{bottom:calc(14px + env(safe-area-inset-bottom))}
+ .footlinks{flex-wrap:wrap;gap:12px 18px}
+ #footer{margin-top:57px;padding-top:26px}
+ .footnote{font-size:12px}
+}
+@media(max-width:420px){
+ :root{--space:15px;--gutter:13px}
+ .site-top{min-height:67px}
+ .top-tools{gap:1px}
+ .cover{padding:28px 22px;min-height:394px}
+ .hero-text h1{font-size:clamp(46px,12.9vw,54px)}
+ .hero-text .btn.big{padding:0 14px;gap:7px;font-size:14px}
+ .hero-text>p{font-size:14px;letter-spacing:0}
+ .pizza-hero{min-height:309px}
+ .pizza-hero .btn.big{padding:0 13px}
+ .heading-side .text-btn{font-size:13px}
+ .ribbon>span{font-size:13px}
+ .home-menu .ribbon>span{display:none}
+ .picks .food-tile small{font-size:11px}
+ .picks .food-tile strong{font-size:14px}
+ .recipe-name .actions{gap:7px}
+ .recipe-name .btn{padding-inline:13px;font-size:14px}
+ .recipe-name .actions .i{width:16px}
+ .ingredient-hero .eyebrow{font-size:12px}
+ .mat-name img{display:none}
+ .shortfall .pill{padding-inline:10px}
+ .planner-toolbar .btn{padding-inline:12px;font-size:13px}
+ .shelf-item .star-btn,.shelf-item .remove{min-width:29px}
+ .chip{padding-inline:11px;font-size:13px}
+ .credits{gap:12px}
+}
+@media(max-width:360px){
+ :root{--space:12px;--gutter:11px}
+ .brand span{font-size:22px}
+ .brand img{width:29px}
+ .top-tools .tool,.top-tools .icon-btn{width:30px;min-width:30px}
+ .cover{padding:24px 16px}
+ .hero-text h1{font-size:45px}
+ .hero-text .btn.big{padding-inline:12px;font-size:13px}
+ .hero-text .actions{gap:7px}
+ .ribbon h2{font-size:27px}
+ .ribbon{gap:7px}
+ .ribbon>span{font-size:12px}
+ .home-index .ribbon>span{display:none}
+ .tray-food img{width:29px;height:29px}
+ .tray{gap:8px}
+ .tick,.picks .tick{min-width:23px;min-height:23px;width:23px;height:23px}
+ .card-data h3{font-size:17px}
+ .card-flags{font-size:11px}
+ .number-row small{font-size:11px}
+ .recipe-name .btn{min-height:41px;padding-inline:11px;font-size:13px}
+ .ingredient-hero{padding-inline:15px}
+ .material{gap:5px}
+ .modal-body{padding-inline:16px}
+ .math-args{grid-template-columns:1fr 1fr}
+ .math-args label:last-child{grid-column:1/-1}
+ .modal-actions{gap:13px}
+ .camera-opts .btn{font-size:13px;gap:4px;padding-inline:10px}
+ .math-totals b{font-size:24px}
+}
